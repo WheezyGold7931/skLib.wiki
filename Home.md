@@ -21,5 +21,5 @@
 | MD5 Hash of String | Expression | `[the] md5 hash of [string] %string%` | set {_md5} to the md5 hash of "A string" |
 | SHA-256 Hash of String | Expression | `[the] sha[-]256 hash of [string] %string%` | set {_md5} to the sha256 hash of "A string" |
 | New Public Pastebin Paste | Expression | `[a] [new] public paste[ ][bin] [with] title[d] %string% [with] (text\|body\|contents) %string%` | set {_url} to a new public paste with title "Pasted with skLib" with text "This is the paste" |
-| New Un-Listed Pastebin Paste | Expression | `[a] [new] un[-| ]listed paste[ ][bin] [with] title[d] %string% [with] (text\|body\|contents) %string%` | set {_url} to a new unlisted paste with title "Pasted with skLib" with text "This is the paste" |
+| New Un-Listed Pastebin Paste | Expression | `[a] [new] un[-\| ]listed paste[ ][bin] [with] title[d] %string% [with] (text\|body\|contents) %string%` | set {_url} to a new unlisted paste with title "Pasted with skLib" with text "This is the paste" |
 | Player's Timezone | Expression | `[the] timezone of [the player] %player%` | set {_tz} to the timezone of player |
