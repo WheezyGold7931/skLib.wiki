@@ -5,8 +5,8 @@
 ## Syntax Table:
 | Name | Type | Awful Syntax | Example |
 | ------ | ------ | -------------------- | -------- |
-| Always false | Condition | `false is true` or `true is false` |  if true is false |
-| Always true | Condition | `true is true` or `false is false` | if true is true |
+| Always false | Condition | `false is true` or `true is false` |  if true is false: |
+| Always true | Condition | `true is true` or `false is false` | if true is true: |
 | VPN/Proxy Check | Condition | `%string% is [a] (proxy\|vpn)` | if "8.8.8.8" is a proxy: |
 | Clicked Item | Expression | `[sk[-]Lib][ ]clicked item` | set {_item} to clicked item |
 | Clicked Row | Expression | `[sk[-]Lib][ ]clicked row` | set {_row} to clicked row |
